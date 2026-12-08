@@ -1,0 +1,20 @@
+{
+  "downloaded": "2026-12-08",
+  "yfinance_version": "1.7.0",
+  "query": "EquityQuery(AND, [\n  EquityQuery(EQ, ['region', 'us']),\n  EquityQuery(IS-IN, ['exchange', 'NMS', 'NYQ']),\n  EquityQuery(GT, ['intradaymarketcap', 2000000000.0])\n])",
+  "n_screened": 250,
+  "extra_tickers": [
+    "AAPL",
+    "AMZN",
+    "GOOGL",
+    "META",
+    "NVDA",
+    "TSLA"
+  ],
+  "failed_tickers": [
+    "ANT",
+    "SKHY",
+    "SPCX"
+  ],
+  "download_kwargs": {}
+}
